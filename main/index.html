@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráfica Express - Impressão Rápida e Qualidade</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <i class="fas fa-print"></i>
+            <p>Preparando sua impressão...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="https://diverse-red-cucs4h2pbu.edgeone.app/logo%20grafica.jpg" alt="Grafmed" id="logo-img">
+                    <span>Grafmed</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#produtos" class="nav-link">Produtos</a></li>
+                    <li><a href="#orcamento" class="nav-link">Orçamento</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Impressão Profissional<br><span class="gradient-text">Em 24 Horas</span></h1>
+            <p class="hero-subtitle">Qualidade superior, entrega rápida e preços imbatíveis para sua empresa</p>
+            <div class="hero-buttons">
+                <a href="#orcamento" class="btn btn-primary">Peça Orçamento Agora</a>
+                <a href="#produtos" class="btn btn-secondary">Ver Produtos</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card">
+                <i class="fas fa-file-invoice-dollar"></i>
+                <span>Orçamento Grátis</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <h2 class="section-title">Nossos Produtos</h2>
+            <div class="produtos-grid">
+                <div class="produto-card" data-preco="50" data-produto="Cartão de Visita">
+                    <div class="produto-image">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3>Cartão de Visita</h3>
+                    <p>100un - Couchê 250g</p>
+                    <div class="preco">R$ <span class="preco-valor">50</span></div>
+                    <button class="btn-adicionar" onclick="adicionarAoCarrinho(this)">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+
+                <div class="produto-card" data-preco="120" data-produto="Flyer A5">
+                    <div class="produto-image">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Flyer A5</h3>
+                    <p>500un - Colorido</p>
+                    <div class="preco">R$ <span class="preco-valor">120</span></div>
+                    <button class="btn-adicionar" onclick="adicionarAoCarrinho(this)">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+
+                <div class="produto-card" data-preco="80" data-produto="Adesivo">
+                    <div class="produto-image">
+                        <i class="fas fa-sticky-note"></i>
+                    </div>
+                    <h3>Adesivo Vinil</h3>
+                    <p>50un - 10x10cm</p>
+                    <div class="preco">R$ <span class="preco-valor">80</span></div>
+                    <button class="btn-adicionar" onclick="adicionarAoCarrinho(this)">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+
+                <div class="produto-card" data-preco="250" data-produto="Banner">
+                    <div class="produto-image">
+                        <i class="fas fa-banner"></i>
+                    </div>
+                    <h3>Banner 1x2m</h3>
+                    <p>Fronto Iluminado</p>
+                    <div class="preco">R$ <span class="preco-valor">250</span></div>
+                    <button class="btn-adicionar" onclick="adicionarAoCarrinho(this)">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+
+                <div class="produto-card" data-preco="35" data-produto="Folder">
+                    <div class="produto-image">
+                        <i class="fas fa-folder"></i>
+                    </div>
+                    <h3>Folder 2 Dobras</h3>
+                    <p>100un - Colorido</p>
+                    <div class="preco">R$ <span class="preco-valor">35</span></div>
+                    <button class="btn-adicionar" onclick="adicionarAoCarrinho(this)">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+
+                <div class="produto-card" data-preco="180" data-produto="Calendário">
+                    <div class="produto-image">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Calendário 2024</h3>
+                    <p>Espiral - 12 páginas</p>
+                    <div class="preco">R$ <span class="preco-valor">180</span></div>
+                    <button class="btn-adicionar" onclick="adicionarAoCarrinho(this)">
+                        <i class="fas fa-plus"></i> Adicionar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Orçamento Rápido -->
+    <section id="orcamento" class="orcamento">
+        <div class="container">
+            <h2 class="section-title">Orçamento Rápido</h2>
+            <div class="orcamento-container">
+                <div class="orcamento-form">
+                    <form id="orcamentoForm">
+                        <div class="form-group">
+                            <label>Produto</label>
+                            <select id="produtoSelect" required>
+                                <option value="">Selecione o produto</option>
+                                <option value="cartao">Cartão de Visita</option>
+                                <option value="flyer">Flyer A5</option>
+                                <option value="adesivo">Adesivo</option>
+                                <option value="banner">Banner</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Quantidade</label>
+                                <input type="number" id="quantidade" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Formato</label>
+                                <select id="formato">
+                                    <option value="padrao">Padrão</option>
+                                    <option value="premium">Premium (+20%)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="total-section">
+                            <div class="total-display">
+                                <span>Total: R$ <span id="totalOrcamento">0,00</span></span>
+                            </div>
+                            <button type="submit" class="btn-orcamento">Solicitar Orçamento</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrinho Modal -->
+    <div id="carrinhoModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Seu Carrinho</h3>
+                <span class="close" onclick="fecharCarrinho()">&times;</span>
+            </div>
+            <div id="carrinhoItens"></div>
+            <div class="carrinho-total">
+                <strong>Total: R$ <span id="carrinhoTotal">0,00</span></strong>
+            </div>
+            <button class="btn-finalizar" onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2>Por que escolher a Gráfica Grafmed?</h2>
+                    <div class="stats">
+                        <div class="stat">
+                            <i class="fas fa-bolt"></i>
+                            <h3>24h</h3>
+                            <p>Entrega Rápida</p>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-star"></i>
+                            <h3>5.0</h3>
+                            <p>Avaliação</p>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-users"></i>
+                            <h3>+1K</h3>
+                            <p>Clientes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <h4>(45) 9955-0199</h4>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>ivangrafmed@gmail.com.br</h4>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Rua Seripe, Ipê 1300<br>Medianeira - PR</h4>
+                    </div>
+                </div>
+                <form class="contato-form" onsubmit="enviarContato(event)">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <input type="tel" placeholder="Telefone">
+                    <textarea placeholder="Sua mensagem..." rows="5" required></textarea>
+                    <button type="submit" class="btn-contato">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://diverse-red-cucs4h2pbu.edgeone.app/logo%20grafica.jpg" alt="Gráfica Grafmed">
+                </div>
+                <p>&copy; 2026 Gráfica Grafmed. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
